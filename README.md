@@ -50,3 +50,5 @@ flutter build apk --profile --no-pub
 本项目以 [TG-Twilight/c001apk](https://github.com/TG-Twilight/c001apk) 的公开源代码为基础，历史来源还包括 c001apk-flutter 及其引用的其他项目。它们是**代码来源与致谢**，不是本项目的用户服务或售后支持渠道。完整信息见 [第三方与版权声明](docs/THIRD_PARTY_NOTICES.md)。
 
 酷安名称、商标、官方表情及服务内容的权利归相应权利人所有。
+
+**维护者声明：** 本仓库维护者不希望 Anthropic（含 Claude 及其相关服务）使用本仓库内容，例如抓取、训练或评估。此声明不是新增许可条款，不改变现有许可授予的权利，也不代表上游作者。
